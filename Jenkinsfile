@@ -7,7 +7,7 @@ pipeline {
         APP_PORT = '9090'
     }
 
-    stages {ee
+    stages {
         stage('Build') {
             steps {
                 echo "Job name: ${jobName}"
